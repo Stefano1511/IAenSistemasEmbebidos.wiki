@@ -1,5 +1,25 @@
 # Inteligencia Artificial (IA) en Sistemas Embebidos
 
+## ESP32  
+
+### Arquitectura
+- Núcleos Xtensa/RISC-V  
+- Subsistemas: Wi-Fi, BLE, ADC/DAC  
+- Modos de bajo consumo y duty-cycle
+- Integración con micrófonos, IMU y cámara  
+- Limitaciones de RAM/Flash  
+
+### Sistema Operativo
+  
+- FreeRTOS y multitarea
+### IA en ESP32  
+- TensorFlow Lite Micro y esp-nn  
+- DS-CNN para Keyword Spotting  
+- CNN-1D y GRU para gestos  
+- Person Detection en ESP32-CAM  
+- Cuantización y pruning agresivo  
+- Comunicación ESP32 → Raspberry Pi (MQTT)  
+
 ## Raspberry Pi  
 
 ### Arquitectura 
@@ -18,27 +38,6 @@
 - RNN, LSTM, GRU para audio/tiempo  
 - Reconocimiento de voz y vibraciones  
 - Optimización
-
-## ESP32  
-
-### Arquitectura
-- Núcleos Xtensa/RISC-V  
-- Subsistemas: Wi-Fi, BLE, ADC/DAC  
-- Modos de bajo consumo y duty-cycle
-- Integración con micrófonos, IMU y cámara  
-- Limitaciones de RAM/Flash  
-
-### Sistema Operativo
-  
-- FreeRTOS y multitarea  
-
-### IA en ESP32 I  
-- TensorFlow Lite Micro y esp-nn  
-- DS-CNN para Keyword Spotting  
-- CNN-1D y GRU para gestos  
-- Person Detection en ESP32-CAM  
-- Cuantización y pruning agresivo  
-- Comunicación ESP32 → Raspberry Pi (MQTT)  
 
 ## ARM - Android  
 
