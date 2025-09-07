@@ -11,12 +11,10 @@
 - Sistemas operativos: Raspberry Pi OS, Ubuntu, Yocto  
 - Librerías: OpenCV, Pytorch, TensorFlow Lite  
 
-### IA en Raspberry Pi I  
+### IA en Raspberry Pi  
 - TensorFlow Lite y ONNX Runtime  
 - CNNs ligeras (MobileNet, ResNet-lite)  
 - Clasificación de imágenes  
-
-### IA en Raspberry Pi II  
 - RNN, LSTM, GRU para audio/tiempo  
 - Reconocimiento de voz y vibraciones  
 - Optimización
@@ -38,8 +36,6 @@
 - TensorFlow Lite Micro y esp-nn  
 - DS-CNN para Keyword Spotting  
 - CNN-1D y GRU para gestos  
-
-### IA en ESP32 II  
 - Person Detection en ESP32-CAM  
 - Cuantización y pruning agresivo  
 - Comunicación ESP32 → Raspberry Pi (MQTT)  
